@@ -1,0 +1,107 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FAJAR LABS</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ font-family:Arial,sans-serif;
+ background:#080d18;
+ color:white;
+}
+nav{
+ padding:22px 8%;
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ border-bottom:1px solid #263248;
+}
+.logo{font-size:23px;font-weight:bold;color:#65aaff}
+.hero{
+ text-align:center;
+ padding:100px 20px 75px;
+}
+.hero h1{font-size:48px;margin:10px}
+.hero h1 span{color:#65aaff}
+.hero p{color:#aab6ca;line-height:1.7}
+.tag{
+ display:inline-block;
+ padding:9px 16px;
+ border:1px solid #315b91;
+ border-radius:30px;
+ color:#82baff;
+}
+.container{max-width:950px;margin:auto;padding:20px}
+.section-title{text-align:center;margin:35px}
+.cards{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+ gap:18px;
+}
+.card{
+ background:#111c30;
+ padding:25px;
+ border:1px solid #263c5c;
+ border-radius:15px;
+}
+.card h3{color:#79b5ff}
+.card p{color:#aab6ca;line-height:1.6}
+footer{
+ text-align:center;
+ color:#8290a6;
+ padding:40px 15px;
+ margin-top:50px;
+ border-top:1px solid #263248;
+}
+button{
+ background:#367fe5;color:white;border:0;
+ padding:12px 22px;border-radius:9px;
+ font-weight:bold;margin-top:15px;
+}
+</style>
+</head>
+<body>
+
+<nav>
+ <div class="logo">FAJAR LABS</div>
+ <div>MY DIGITAL WORLD</div>
+</nav>
+
+<section class="hero">
+ <div class="tag">CREATIVE DEVELOPMENT LAB</div>
+ <h1>WELCOME TO <span>FAJAR LABS</span></h1>
+ <p>Tempat ide kreatif berubah menjadi proyek digital.<br>
+ Website, game, teknologi, dan eksperimen.</p>
+ <button onclick="document.getElementById('projects').scrollIntoView({behavior:'smooth'})">
+ EXPLORE PROJECTS
+ </button>
+</section>
+
+<div class="container" id="projects">
+ <h2 class="section-title">MY WORKSPACE</h2>
+ <div class="cards">
+  <div class="card">
+   <h3>🌐 Web Development</h3>
+   <p>Membangun website modern dan interaktif.</p>
+  </div>
+  <div class="card">
+   <h3>🎮 Game Development</h3>
+   <p>Menciptakan dunia game dan pengalaman bermain.</p>
+  </div>
+  <div class="card">
+   <h3>🤖 AI Experiments</h3>
+   <p>Eksperimen teknologi dan kecerdasan buatan.</p>
+  </div>
+ </div>
+</div>
+
+<footer>
+ © 2026 FAJAR LABS · Built with creativity.
+</footer>
+
+</body>
+</html>
